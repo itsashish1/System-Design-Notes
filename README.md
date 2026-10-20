@@ -1,4 +1,4 @@
-11# System-Design-Notes
+# System-Design-Notes
 
 > Comprehensive System Design interview preparation for SDE roles
 
